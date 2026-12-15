@@ -1,18 +1,5 @@
 # -*- coding: utf-8 -*-
-"""
-RAMDE / ALMDE  — aligned with the paper.
 
-Fixed population N (no LPSR).
-Elite size P:
-    P = max(2, round(N/2 * (2 - FES/FES_max)))
-MRL: O1 = A E - x_best, O2 = B E - X_SEL2, O3 = C X_SEL3 - X
-MPA: Lehmer mean of successful F/CR, gen window = 10
-F, CR clipped to [0.1, 0.9]
-
-Protocol:
-  CEC2017  D in [10, 30]   MaxFES = 10000*D    funcs 1..30 skip 2
-  CEC2022  D in [10, 20]            MaxFES = 10000*D    funcs 1..12
-"""
 import datetime
 import os
 import random
